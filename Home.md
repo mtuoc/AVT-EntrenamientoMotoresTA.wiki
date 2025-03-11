@@ -1,4 +1,5 @@
 # Prácticas de entrenamiento de motores de traducción automática
 
 * [Preparación para las prácticas](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Preparaci%C3%B3n-para-las-pr%C3%A1cticas)
-* [Semana 1](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-1.-Corpus-paralelos-disponibles)
+* [Semana 1: Corpus paralelos disponibles](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-1.-Corpus-paralelos-disponibles)
+* [Semana 2. Instrucciones Unix para el procesamiento de corpus y MTUOC‐utils](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-2.-Instrucciones-Unix-para-el-procesamiento-de-corpus-y-MTUOC%E2%80%90utils)
