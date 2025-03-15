@@ -19,3 +19,4 @@ En este caso podemos utilizar un programa denominado LF-Aligner, que ofrece una 
 
 En este caso es mejor utilizar otro programa, denominado Hunalign (de hecho, LF-Aligner utiliza Hunalign, pero ofrece una interfaz gráfica sencilla). Hunalign funciona solo en Terminal (aunque hay versiones para Windows, Linux y Mac), pero el proyecto MTUOC ofrece soluciones para que su uso sea muy sencillo. Podemos aprender a hacerlo en el siguiente tutorial:
 
+[Tutorial: Alineación automática de documentos con hunalign y MTUOC‐autoaligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign-y-MTUOC%E2%80%90autoaligner)
