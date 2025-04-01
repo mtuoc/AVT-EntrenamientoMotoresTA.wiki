@@ -5,3 +5,4 @@
 * [Semana 2. Instrucciones Unix para el procesamiento de corpus y MTUOC‐utils](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-2.-Instrucciones-Unix-para-el-procesamiento-de-corpus-y-MTUOC%E2%80%90utils)
 * [Semana 3. Alineación automática de documentos](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-3.-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos)
 * [Semana 4. Creación de corpus paralelos y comparables a partir de descargas de web](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-4.-Creaci%C3%B3n-de-corpus-paralelos-y-comparables-a-partir-de-descargas-de-web)
+* [Semana 5. Limpieza de corpus](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-5.-Limpieza-de-corpus)
