@@ -1,0 +1,3 @@
+Esta semana aprenderemos a entrenar motores de traducción automática neuronal con Marian. Es importante tener en cuenta que para poder llevar a cabo el proceso de entrenamiento es necesario disponer de ordenadores con una o más unidades GPU potentes. Por este motivo, en tu ordenador podrás iniciar los entrenamientos, pero cuando todo funcione, ponte en contacto con el responsable de tus prácticas para que te dé acceso a un servidor con unidades GPU para llevar a cabo el entrenamiento completo.
+
+El proceso de entrenamiento se explica en el siguiente tutorial: [Tutorial: entrenamiento de motores de traducción automática neuronal con Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-motores-de-traducci%C3%B3n-autom%C3%A1tica-neuronal-con-Marian)
