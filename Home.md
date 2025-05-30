@@ -8,4 +8,4 @@
 * [Semana 5. Limpieza de corpus paralelos](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-5.-Limpieza-de-corpus)
 * [Semana 6. Combinación de corpus paralelos](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-6.-Combinaci%C3%B3n-de-corpus-paralelos)
 * [Semana 7. Preprocesamiento de corpus paralelos](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-7.-Preprocesamiento-de-corpus-paralelos)
-* [Semana 8. Entrenamiento de motores de traducción automática neuronal con Marian]()
+* [Semana 8. Entrenamiento de motores de traducción automática neuronal con Marian](https://github.com/mtuoc/AVT-EntrenamientoMotoresTA/wiki/Semana-8.-Entrenamiento-de-motores-de-traducci%C3%B3n-autom%C3%A1tica-neuronal-con-Marian)
